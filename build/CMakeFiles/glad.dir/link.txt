@@ -1,0 +1,2 @@
+/usr/bin/ar qc libglad.a "CMakeFiles/glad.dir/Users/divayagarwal/libigl/build/_deps/glad-src/src/glad.c.o"
+/usr/bin/ranlib libglad.a

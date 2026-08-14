@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.20)
+project(VisualCAD)
+
+add_executable(cad cad.cpp)
+
+target_include_directories(cad PRIVATE
+	/Users/divayagarwal/libigl/include 
+	/opt/homebrew/include/eigen3
+)
+

@@ -1,0 +1,3 @@
+/Users/divayagarwal/Desktop/VisualCAD/build/CMakeFiles/cad.dir
+/Users/divayagarwal/Desktop/VisualCAD/build/CMakeFiles/edit_cache.dir
+/Users/divayagarwal/Desktop/VisualCAD/build/CMakeFiles/rebuild_cache.dir

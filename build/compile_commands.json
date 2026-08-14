@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/Users/divayagarwal/Desktop/VisualCAD/build",
+  "command": "/usr/bin/c++  -I/Users/divayagarwal/libigl/include -I/opt/homebrew/include/eigen3 -I/Users/divayagarwal/libigl/build/_deps/glad-src/include -I/opt/homebrew/include -std=gnu++17 -arch arm64 -o CMakeFiles/cad.dir/cad.cpp.o -c /Users/divayagarwal/Desktop/VisualCAD/cad.cpp",
+  "file": "/Users/divayagarwal/Desktop/VisualCAD/cad.cpp",
+  "output": "CMakeFiles/cad.dir/cad.cpp.o"
+},
+{
+  "directory": "/Users/divayagarwal/Desktop/VisualCAD/build",
+  "command": "/usr/bin/cc  -I/Users/divayagarwal/libigl/include -I/opt/homebrew/include/eigen3 -I/Users/divayagarwal/libigl/build/_deps/glad-src/include -I/opt/homebrew/include  -arch arm64 -o CMakeFiles/cad.dir/Users/divayagarwal/libigl/build/_deps/glad-src/src/glad.c.o -c /Users/divayagarwal/libigl/build/_deps/glad-src/src/glad.c",
+  "file": "/Users/divayagarwal/libigl/build/_deps/glad-src/src/glad.c",
+  "output": "CMakeFiles/cad.dir/Users/divayagarwal/libigl/build/_deps/glad-src/src/glad.c.o"
+}
+]
