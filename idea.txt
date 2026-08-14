@@ -6,3 +6,20 @@ ok so this my second day working, ok perfect, we got touching not touching, and 
 
 
 k so whats the most effecient way to do this, we can obdiously loop again, and get the lm.x,y,z values, but thats not effecient, we already have 
+
+
+
+
+
+ok so this is day 3, my idea is that we will now take the lanmarks and emulate our own hand
+this emulation will be informed from individual landmarks that we have, from this we can now effectively have a more
+reliable frame of reference for the objects rotation, as before the landmarks were very jagaddy nd moveed al over the place
+due to the noise of the system, instead now we try to implement something that reduces this noise by creating a simulation of the actyal hand itslef
+this allows us to better control the object as the emulation will be on the same plane and noise. and geometrical level as the actual 
+object we are rotating, i hope i can later on use fable 5 to enhance the visuals as i have defined before with the bluye and the freecad look, i hope
+that by the end of this week i can these basics down. currently i have opencode running, and im waiting for its ideas, im kinda unsure, sure i can go and look for libraries, 
+or no wait, would we emulagte this hand using libigl as well, no, i think so, i want the hand to look like a propper 2d object rather than an actual collection of 3d boxes, like 2d swuares that change 
+their shading specifically to look as though they were 3d, not rlly 3d loking when we compare them to the actual object. 
+ok so for that, we might just crate th object in libigl, have its x,y,z values, but when we project we dont nesseacrily have lighting values, or maybe we emilayte it in libigl, but then the 
+shading is just its transparency, yes that could work, the more behind the object is the more transparent we draw it, and even the things at the most front arent fully visible, i think that coukld work, its not a bad idea, 
+something worth trying, maybe we could even get a cool effect out of it/ 
